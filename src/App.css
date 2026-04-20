@@ -1,6 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
 form {
   display: flex;
   flex-direction: column;
   gap: 10px;
   align-items: flex-start;
+  padding: 10px;
+  background-color: rgb(228, 255, 246);
+  height: 100vh;
+
+  input, textarea, select {
+    border: 1px solid rgb(0, 146, 98);
+    border-radius: 4px;
+    padding: 4px;
+  }
+
+  textarea {
+    min-width: 400px;
+    font-size: 0.8rem;
+  }
+}
+
+button {
+  background-color: rgb(172, 255, 227);
+  color: rgb(0, 146, 98);
+  font-weight: 600;
+  border: 1px solid rgb(0, 146, 98);
+  border-radius: 999px;
+  margin: 10px 0;
+  padding: 4px 14px;
 }
